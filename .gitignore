@@ -1,0 +1,4 @@
+skillbaaz.db
+backups/
+__pycache__/
+.secret_key
